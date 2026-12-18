@@ -1,14 +1,14 @@
 # Samuel Ogunti
 
-**AI & Cloud Security Leader | Zero Trust Advocate | AWS Authorized Instructor**
+**Cloud Security, Zero Trust & AI Security | DSc Candidate | Writer, Algorithmic Muse**
 
-Practitioner and thought leader at the intersection of AI/ML and cybersecurity, helping organizations navigate secure cloud adoption, responsible AI governance, and Zero Trust architecture.
+I write Algorithmic Muse, plain-language guides to AI, cloud, and cybersecurity for beginners and career changers. I'm also a DSc candidate at Marymount University, researching Zero Trust and security in the age of AI.
 
 ---
 
 ### Credentials
 
-D.Sc. Cybersecurity (in progress) | MBA Cybersecurity Risk Management | M.S. Cybersecurity | CISM | AWS Certified Solutions Architect - Professional | AWS Certified Security Specialty
+D.Sc. Cybersecurity (in progress) | MBA Cybersecurity Risk Management | AWS Certified Solutions Architect - Professional | AWS Certified Security Specialty | AWS Certified AI Practitioner
 
 ---
 
@@ -21,11 +21,10 @@ D.Sc. Cybersecurity (in progress) | MBA Cybersecurity Risk Management | M.S. Cyb
 ### Currently Exploring
 
 - AI/ML security patterns and responsible AI governance
-- AWS Certified AI Practitioner (AIF-C01)
 
 ### Founder
 
-[TheAWSTrainer](https://theawstrainer.com) - Making cloud security and AWS knowledge accessible through training, content, and community
+[Algorithmic Muse Technology](https://algorithmicmuse.com) - Cloud security consulting and training
 
 ### Open to Collaboration
 
@@ -37,7 +36,7 @@ D.Sc. Cybersecurity (in progress) | MBA Cybersecurity Risk Management | M.S. Cyb
 
 ### Connect
 
-Website: [samogunti.com](https://samogunti.com)
+Newsletter: [learn.samogunti.com](https://learn.samogunti.com)
 LinkedIn: [linkedin.com/in/samogunti](https://linkedin.com/in/samogunti)
 
 ---
